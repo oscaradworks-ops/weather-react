@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Esto forzará el fondo oscuro y centrará todo */
+:root {
+  background-color: #0f172a;
+  color: white;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
