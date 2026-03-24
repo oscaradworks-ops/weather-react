@@ -35,7 +35,7 @@ Follow these steps to run the project locally:
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/your-username/weather-app-pro.git](https://github.com/your-username/weather-app-pro.git)
+git clone https://github.com/oscaradworks-ops/weather-react.git
 cd weather-app-pro
 2. Install dependencies
 Bash
